@@ -1,5 +1,5 @@
 import random
-random_num = random.randint(0,100)
+random_num = random.randint(1,100)
 print("Welcome to Guessing Master\nYou only have 10 attempts to guess the number ")
 count = 0
 while count < 10:
